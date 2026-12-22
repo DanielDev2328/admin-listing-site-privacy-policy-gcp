@@ -1,6 +1,6 @@
 # 🔐 Política de Privacidade — Cookie Watcher Admin Listings
 
-Este repositório guarda a **página de política de privacidade** da extensão do Chrome **Cookie Watcher Admin Listings**. A página é publicada automaticamente pelo **GitLab Pages** e o link dela é exigido na publicação da extensão na Chrome Web Store.
+Este repositório guarda a **página de política de privacidade** da extensão do Chrome **Cookie Watcher Admin Listings**. A página é publicada automaticamente pelo **GitHub Pages** e o link dela é exigido na publicação da extensão na Chrome Web Store.
 
 ---
 
@@ -9,7 +9,7 @@ Este repositório guarda a **página de política de privacidade** da extensão 
 | Arquivo | Para que serve |
 | --- | --- |
 | `index.html` | A política de privacidade, em português e inglês |
-| `.gitlab-ci.yml` | Pipeline que publica os arquivos no GitLab Pages |
+| `.github/workflows/pages.yml` | Workflow que publica o `index.html` no GitHub Pages |
 | `README.md` | Este arquivo |
 
 ---
@@ -24,11 +24,15 @@ A extensão lê os cookies de sessão `SPC_SEC_SI` e `SSO_C` do `admin.listing.s
 
 ## 🚀 Como publicar
 
-1. Edite o `index.html`.
-2. Faça o commit e o push para a branch padrão (`main`).
-3. O pipeline `pages` roda sozinho e publica a página no GitLab Pages.
+Pré-requisito (feito uma vez): em **Settings > Pages**, em **Build and deployment**, escolha **Source: GitHub Actions**.
 
-Acompanhe o pipeline em **Build > Pipelines**. O link publicado aparece em **Deploy > Pages**.
+1. Edite o `index.html`.
+2. Faça o commit e o push para a `main`.
+3. O workflow **Deploy GitHub Pages** roda sozinho e publica a página.
+
+Acompanhe o deploy na aba **Actions**. A URL publicada aparece no próprio job e em **Settings > Pages**.
+
+Você também pode rodar o deploy manualmente pela aba **Actions**, em **Deploy GitHub Pages > Run workflow**.
 
 ---
 
